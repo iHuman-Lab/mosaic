@@ -612,7 +612,7 @@ This enables full post-hoc replay and analysis without re-running the experiment
 
 ## Eye-Tracking Integration
 
-**Package:** `ixp` (internal experiment framework) + `tobii-research`
+**Package:** [`ixp`](https://github.com/iHuman-Lab/ixp) (our laboratory's open-source experiment framework) + `tobii-research`. Install them with `pip install -e ".[experiment]"` and `pip install git+https://github.com/iHuman-Lab/ixp.git`. The `mosaic` package and its tests do not need them.
 
 - `TobiiEyeTracker` is initialized and calibrated before the experiment begins
 - Optional recalibration between tasks

@@ -9,7 +9,7 @@
 ## Install
 
 ```bash
-pip install ihuman-mosaic
+pip install git+https://github.com/iHuman-Lab/mosaic.git
 mosaic demo   # verify the install
 mosaic play   # open the GUI
 ```

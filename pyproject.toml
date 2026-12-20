@@ -34,7 +34,10 @@ Issues = "https://github.com/iHuman-Lab/mosaic/issues"
 mosaic = "mosaic.cli:main"
 
 [project.optional-dependencies]
-experiment = ["llama_index"]
+experiment = [
+    "llama_index",
+    "tobii-research",
+]
 docs = ["mkdocs", "mkdocs-material", "mkdocstrings[python]"]
 
 [tool.setuptools.packages.find]

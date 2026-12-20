@@ -42,7 +42,7 @@ Its first testbed is a search-and-rescue scenario: a building on fire, victims t
 ### Installation
 
 ```bash
-pip install ihuman-mosaic
+pip install git+https://github.com/iHuman-Lab/mosaic.git
 ```
 
 The PyPI name is `ihuman-mosaic`; the Python package is `mosaic` (`import mosaic`). Python 3.10 or newer.
@@ -54,7 +54,7 @@ mosaic demo    # headless random-agent episode, prints a result
 mosaic play    # play a search-and-rescue mission in the GUI (no API key needed)
 ```
 
-To work on MOSAIC itself, clone the repo and run `pip install -e ".[experiment]"`.
+To work on MOSAIC itself, clone the repo and run `pip install -e ".[experiment]"`. The experiment layer also needs [`ixp`](https://github.com/iHuman-Lab/ixp), our laboratory's experiment framework: `pip install git+https://github.com/iHuman-Lab/ixp.git`. `mosaic` and the tests run without it.
 
 ### Run Your First Rescue Mission
 
@@ -129,7 +129,7 @@ src/
 ```
 
 `mosaic/` ships generic defaults (neutral rewards, neutral victim health, MiniGrid's own
-max-steps fallback) so `pip install ihuman-mosaic` alone runs a working SAR episode. `experiment/`
+max-steps fallback) so `pip install git+https://github.com/iHuman-Lab/mosaic.git` alone runs a working SAR episode. `experiment/`
 supplies this lab's exact calibrated values on top, via the constructor injection points
 `mosaic/sar/` exposes — see `REFERENCE.md` for the full list.
 
